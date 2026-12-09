@@ -42,7 +42,7 @@ Paper status and equal-contribution attribution are editable in `paper.status`, 
 
 ## Publish on GitHub Pages
 
-The intended user-site repository is **`atillaalpyavuz/atillaalpyavuz.github.io`**, with the address **`https://atillaalpyavuz.github.io/`** once deployment succeeds. This is the destination configuration, not a claim that deployment has completed.
+The public repository is **`atillaalpyavuz/atillaalpyavuz.github.io`**. The portfolio is published at **https://atillaalpyavuz.github.io/**.
 
 The `.github/workflows/deploy-pages.yml` workflow builds and deploys the site on pushes to `main` or a manual run. In the repository's **Settings → Pages**, choose **GitHub Actions** as the publishing source. The workflow uses Python only during the build; the deployed site consists entirely of static files.
 
