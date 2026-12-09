@@ -1,0 +1,175 @@
+{
+  "name": "Atilla Alp Yavuz",
+  "role": "MSc Computer Science",
+  "institution": "Karlsruhe Institute of Technology",
+  "intro": "I’m an MSc Computer Science student at KIT. I work across reinforcement learning, robotics, computer vision, and multimodal deep learning.",
+  "email": "atillaalpyavuz@gmail.com",
+  "academicEmail": "upwne@student.kit.edu",
+  "cv": "assets/CV_Atilla_Alp_Yavuz.pdf",
+  "portrait": {"src": "assets/portrait.jpeg", "alt": "Portrait of Atilla Alp Yavuz", "width": 998, "height": 1134},
+  "profiles": [
+    {"label": "LinkedIn", "url": "https://www.linkedin.com/in/atilla-alp-yavuz-5a79152a0/"},
+    {"label": "Google Scholar", "url": "https://scholar.google.com/citations?user=a_wCLL8AAAAJ"},
+    {"label": "GitHub", "url": "https://github.com/Atilla-Alp-Yavuz"}
+  ],
+  "paper": {
+    "title": "Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators",
+    "authors": "E. U. Dincer, G. Toga*, A. A. Yavuz*, A. Nick, B. Deml, G. Neumann.",
+    "contribution": "*Equal contribution: G. Toga and A. A. Yavuz.",
+    "status": "arXiv preprint, 2026 · Under peer review",
+    "summary": "Interface design for human supervision and intervention in autonomous robot manipulation, connecting robot teleoperation, real-time simulation, and human-in-the-loop learning.",
+    "links": [
+      {"label": "Read on arXiv", "url": "https://arxiv.org/abs/2612.02316"},
+      {"label": "Project website", "url": "https://supervise-intervene-improve.github.io/"}
+    ]
+  },
+  "projects": [
+    {
+      "category": "Robot learning · KIT ALR",
+      "title": "Robot teleoperation & intervention",
+      "date": "2025–2026",
+      "summary": "Robot-side architecture for VR-integrated teleoperation, a real-time Franka Emika digital twin, and tools for corrective intervention, trajectory replay, and replanning.",
+      "tags": ["Human-in-the-loop learning", "Digital twins"],
+      "links": [{"label": "Explore the work", "url": "alr.html"}, {"label": "Related research project", "url": "https://supervise-intervene-improve.github.io/"}]
+    },
+    {
+      "category": "Computer vision · KIT CVHCI",
+      "title": "Human-aligned visual evaluation",
+      "date": "2026",
+      "summary": "Research toward a reference-free evaluation metric for visual in-context learning, combining foundation-model representations, visual analogy, and human perceptual judgments.",
+      "tags": ["Visual in-context learning", "Foundation models"],
+      "links": [{"label": "Explore the work", "url": "cvhci.html"}]
+    },
+    {
+      "category": "Multimodal learning · Senior project",
+      "title": "InterAlyze",
+      "date": "2024–2025",
+      "summary": "A multimodal affective computing framework for interview assessment, combining audio, visual, and textual signals to study engagement, attentiveness, and behavioral attributes.",
+      "recognition": "1st of 44 teams · Bilkent CS Fair 2025 · Sibel Özelçi Best Senior Design Award",
+      "tags": ["Affective computing", "Multimodal fusion"],
+      "links": [{"label": "Project website", "url": "https://interalyze.github.io/"}]
+    },
+    {
+      "category": "Reinforcement learning · Ongoing project",
+      "title": "Ambulance route optimization",
+      "date": "2025–Present",
+      "summary": "Developing a multi-agent reinforcement learning framework for adaptive traffic signals, with decentralized intersection agents working toward lower emergency vehicle travel times.",
+      "tags": ["Multi-agent RL", "Traffic signal control"],
+      "links": [{"label": "View on GitHub", "url": "https://github.com/Atilla-Alp-Yavuz/Ambulance-Route-Optimization"}]
+    }
+  ],
+  "experience": [
+    {
+      "type": "Research",
+      "role": "Student Research Intern",
+      "organization": "KIT · Autonomous Learning Robots (ALR) Lab",
+      "organizationUrl": "https://alr-kit.de/",
+      "date": "November 2025 – October 2026",
+      "location": "Karlsruhe, Germany",
+      "summary": "Supervisory control and intervention in autonomous robot manipulation, with a focus on teleoperation, digital twins, and corrective trajectories. Supervised by Prof. Dr. Gerhard Neumann.",
+      "detail": {
+        "page": "alr.html",
+        "title": "Human oversight of robot manipulation",
+        "intro": "At the Autonomous Learning Robots Lab at Karlsruhe Institute of Technology, I worked on the systems that let people supervise autonomous robot manipulation, take over when needed, and record corrections for iterative policy improvement.",
+        "introLinkText": "Autonomous Learning Robots Lab",
+        "sections": [
+          {"title": "Robot-side teleoperation architecture", "body": "I built the robot-side architecture of a VR-integrated teleoperation and intervention system. This included VR and desktop intervention interfaces, kinesthetic control, and joint-space mirroring of learned manipulation policies."},
+          {"title": "A real-time digital twin", "body": "I built and optimized a physics-based digital twin of a Franka Emika robot to mirror motion, joint states, and gripper behavior. I worked on the real-to-simulation pipeline to improve synchronization accuracy, responsiveness, and consistency between the physical robot and its simulated counterpart."},
+          {"title": "Recording and corrective trajectories", "body": "I implemented trajectory recording, replay, and multi-view monitoring tools, including support for controlling and visualizing up to 16 trajectories simultaneously in simulation. I also designed an operator-in-the-loop replanning and trajectory-stitching framework: an operator can intervene at a chosen point, teleoperate a correction, and integrate the new segment into the trajectory."}
+        ],
+        "figuresTitle": "From supervision to correction",
+        "figuresIntro": "The project overview connects the supervisory interfaces, intervention controls, and reuse of corrective demonstrations. My contributions focused on the robot-side architecture, digital twin, and trajectory tools within this broader workflow.",
+        "figures": [
+          {"src": "assets/alr-supervise-intervene-improve.png", "width": 799, "height": 361, "title": "Supervise, Intervene, Improve", "alt": "Workflow showing scene supervision through desktop and VR views, human control of a robot arm, and corrective demonstrations feeding a trajectory dataset and offline policy update.", "caption": "Operators inspect robot scenes through desktop or VR views, take control to provide corrective motion, and collect targeted demonstrations for an offline policy update. The diagram shows the project’s complete supervision–intervention–improvement workflow."}
+        ],
+        "publication": true,
+        "links": []
+      }
+    },
+    {
+      "type": "Research",
+      "role": "Student Research Assistant (HiWi)",
+      "organization": "KIT · Computer Vision for Human-Computer Interaction (CVHCI) Lab",
+      "organizationUrl": "https://cvhci.iar.kit.edu/",
+      "date": "August 2026 – November 2026",
+      "location": "Karlsruhe, Germany",
+      "summary": "Human-aligned evaluation for visual in-context learning, including foundation-model features and perceptual studies. Supervised by Dr. Simon Reiss; continuing research collaboration as a co-author beyond the formal employment period.",
+      "detail": {
+        "page": "cvhci.html",
+        "title": "Human-aligned visual evaluation",
+        "intro": "At KIT’s Computer Vision for Human-Computer Interaction Lab, I worked on a reference-free, human-aligned evaluation metric for visual in-context learning. The research combines visual transformation similarity, contextual relationships, and perceptual alignment.",
+        "introLinkText": "Computer Vision for Human-Computer Interaction Lab",
+        "sections": [
+          {"title": "Comparing visual transformations", "body": "I investigated how vision foundation models—including CLIP, DINOv2, and DINOv3—and representation similarity methods can quantify visual analogies and predict human similarity judgments. The focus was on relationships between visual examples, rather than only the appearance of individual images."},
+          {"title": "Connecting metrics to human judgments", "body": "I worked on the design of controlled human evaluation studies using perceptual triplet comparisons, task-specific sampling, and statistical analysis to validate the metric’s alignment with human judgments."},
+          {"title": "Modular evaluation pipelines", "body": "I built Python pipelines for feature extraction, similarity computation, dataset processing, and evaluation across diverse computer vision tasks. The work was supervised by Dr. Simon Reiss, and the research collaboration continues beyond my formal employment period as a co-author on the resulting publication."}
+        ],
+        "figuresTitle": "Challenging visual comparisons",
+        "figuresIntro": "These examples illustrate how difficult it can be for people to compare visual transformations in this task.",
+        "figuresNote": "Context A and Context B are two reference input–output pairs. The query is the pair being compared with them to judge which reference shows a more similar visual transformation.",
+        "figuresLayout": "comparison",
+        "figures": [
+          {"src": "assets/cvhci-high-t.png", "width": 905, "height": 658, "title": "Indoor scene segmentation", "alt": "Two groups of bathroom photographs and corresponding color-coded semantic segmentation maps, with Context A, Query, and Context B rows, labeled High T.", "caption": ""},
+          {"src": "assets/cvhci-low-t.png", "width": 702, "height": 522, "title": "Aerial image detection", "alt": "Two groups of aerial photographs, including aircraft and airport scenes, paired with red and green box-like detection outputs, labeled Low T.", "caption": ""}
+        ],
+        "links": []
+      }
+    },
+    {
+      "type": "Industry",
+      "role": "Autonomous Systems Design Intern",
+      "organization": "Meteksan Savunma Sanayi",
+      "date": "August 2024 – September 2024",
+      "location": "Ankara, Turkey",
+      "summary": "Developed a reinforcement learning engine for Pacman using DQN variants, prioritized experience replay, and scenario-specific pretraining.",
+      "links": [{"label": "Pacman AI engine", "url": "https://github.com/Atilla-Alp-Yavuz/Pacman-AI-Engine"}],
+      "detail": {
+        "page": "meteksan.html",
+        "title": "Reinforcement learning for Pacman",
+        "intro": "During my Autonomous Systems Design internship at Meteksan Savunma Sanayi, I developed an AI engine for Pacman using reinforcement learning.",
+        "sections": [
+          {"title": "Value-based agents", "body": "I designed and deployed a reinforcement learning agent using Gymnasium, PyTorch, and OpenCV, implementing Deep Q-Networks, Double DQN, and Dueling Network architectures."},
+          {"title": "Experience replay and pretraining", "body": "I implemented prioritized experience replay to focus learning on critical game states. I also worked on scenario-specific pretraining for power-pill and ghost-escape strategies to support convergence and agent performance."}
+        ],
+        "figures": [],
+        "links": [{"label": "View Pacman AI engine on GitHub", "url": "https://github.com/Atilla-Alp-Yavuz/Pacman-AI-Engine"}]
+      }
+    },
+    {
+      "type": "Industry",
+      "role": "Data Science & Software Engineer Intern",
+      "organization": "Ave Bilişim",
+      "date": "August 2023 – September 2023",
+      "location": "Ankara, Turkey",
+      "summary": "Built NLP pipelines for historical Turkish texts using N-grams and RoBERTa, alongside backend development with Spring Boot, Cucumber, and JWT.",
+      "detail": {
+        "page": "ave-bilisim.html",
+        "title": "Historical text analysis & backend development",
+        "intro": "At Ave Bilişim, I worked on natural language processing for historical Turkish documents and backend functionality for a business operations platform.",
+        "sections": [
+          {"title": "Patterns in historical Turkish texts", "body": "I designed an N-gram-based framework to identify patterns and calculate the frequency of meaningful phrases in early twentieth-century Turkish texts. I also used PyTorch-based NLP methods to filter obsolete words and grammar during conversion from Ottoman Turkish to modern Turkish."},
+          {"title": "Transfer learning for document analysis", "body": "I developed a pipeline using transfer learning on RoBERTa for frequency analysis and documentation of telegrams mentioned in unstructured Turkish documents from 1928."},
+          {"title": "Backend services", "body": "I implemented backend functionality for a big-data system supporting Somali companies’ business operations, using Spring Boot, Cucumber for behavior-driven development, and JWT."}
+        ],
+        "figures": [],
+        "links": []
+      }
+    }
+  ],
+  "education": [
+    {
+      "institution": "Karlsruhe Institute of Technology",
+      "degree": "MSc Computer Science",
+      "date": "2025–2028",
+      "location": "Karlsruhe, Germany",
+      "details": ["Specializations: Human-Centered Machine Intelligence; Robotics & Automation", "Minor: Biologically Inspired Robotics"]
+    },
+    {
+      "institution": "Bilkent University",
+      "degree": "BSc Computer Engineering",
+      "date": "2021–2025",
+      "location": "Ankara, Turkey",
+      "details": ["Graduated with honors", "Senior project: InterAlyze, a multimodal affective computing framework"]
+    }
+  ]
+}

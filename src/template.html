@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="$name — $role at KIT. Research and projects in robot learning, computer vision, multimodal deep learning, and human-centered AI.">
+  <meta name="theme-color" content="#f9fafb">
+  <meta property="og:title" content="$name | Research &amp; Projects">
+  <meta property="og:description" content="Research and projects at the intersection of robot learning, computer vision, and human-centered AI.">
+  <meta property="og:type" content="website">
+  <title>$name | Research &amp; Projects</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark" aria-label="$name, back to top">AAY<span class="wordmark-dot" aria-hidden="true">.</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">+</span></button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cv" href="$cv">CV (PDF)</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="top" class="hero container" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <h1 id="intro-title">$name</h1>
+        <p class="hero-role">$role <span>·</span> KIT</p>
+        <p class="hero-intro">$intro</p>
+        <div class="hero-links" aria-label="Contact and professional links"><a class="text-link" href="mailto:$email">Email</a>$profiles<a class="text-link" href="$cv">CV (PDF)</a></div>
+      </div>
+      <div class="hero-portrait">$portrait</div>
+    </section>
+
+    <section id="work" class="section container" aria-labelledby="work-title">
+      <div class="section-heading"><div><p class="eyebrow">Research in practice</p><h2 id="work-title">Selected work</h2></div></div>
+      <article class="featured-paper">
+        <div class="paper-topline"><span class="eyebrow">Featured publication</span><span class="paper-status">$paper_status</span></div>
+        <div class="paper-layout">
+          <div class="paper-main"><h3>$paper_title</h3><p class="paper-authors">$paper_authors</p><p class="contribution">$paper_contribution</p></div>
+          <div class="paper-detail"><p>$paper_summary</p>$paper_links</div>
+        </div>
+      </article>
+      <div class="project-grid">$projects</div>
+    </section>
+
+    <section id="experience" class="section container" aria-labelledby="experience-title">
+      <div class="section-heading"><div><p class="eyebrow">Research &amp; industry</p><h2 id="experience-title">Experience</h2></div><a class="text-link" href="$cv">CV (PDF)</a></div>
+      <div class="experience-list">$experience</div>
+    </section>
+
+    <section id="education" class="section education-section" aria-labelledby="education-title">
+      <div class="container"><div class="section-heading"><div><p class="eyebrow">Academic background</p><h2 id="education-title">Education</h2></div></div><div class="education-grid">$education</div></div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+      <div class="container contact-inner"><div><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s connect.</h2><p>For conversations about research, projects,<br class="desktop-break"> and shared interests.</p></div>
+      <div class="contact-details"><a class="contact-email" href="mailto:$email">$email</a><a class="academic-email" href="mailto:$academic_email">$academic_email <span>· KIT</span></a><div class="profile-links" aria-label="Contact profiles">$profiles</div></div></div>
+    </section>
+  </main>
+  <footer class="container site-footer"><p>$name</p><div><a href="$cv">CV (PDF)</a><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
