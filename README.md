@@ -40,11 +40,19 @@ Each experience has a `detail` object with its output filename, introduction, co
 
 Paper status and equal-contribution attribution are editable in `paper.status`, `paper.authors`, and `paper.contribution`. They reflect the supplied CV, without assuming acceptance. The exact profile URLs supplied in the request are used in both the hero and contact sections.
 
-## Publish on any static host
+## Publish on GitHub Pages
+
+The intended user-site repository is **`atillaalpyavuz/atillaalpyavuz.github.io`**, with the address **`https://atillaalpyavuz.github.io/`** once deployment succeeds. This is the destination configuration, not a claim that deployment has completed.
+
+The `.github/workflows/deploy-pages.yml` workflow builds and deploys the site on pushes to `main` or a manual run. In the repository's **Settings → Pages**, choose **GitHub Actions** as the publishing source. The workflow uses Python only during the build; the deployed site consists entirely of static files.
+
+See the [GitHub Pages setup documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site) and [custom workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+## Prepare the static files locally
 
 Run `python scripts/prepare_publish.py` to regenerate the pages and collect the five HTML files and their assets in `dist/`. The script checks that local links resolve to files in the published directory. Upload the contents of `dist/`, preserving relative paths. No build step is needed on the host. Keep `content.json`, `scripts/`, and `src/` in your source repository for future editing. Do not deploy the local `.tools/` or `.qa/` folders; these contain optional development-only validation tools and output.
 
-Sites hosting is configured in `.openai/hosting.json`, with `dist/` as the static directory. The generated deployment archives go in the ignored `outputs/` folder. For future Sites updates, rebuild the publishing directory and publish a new version of the existing Site.
+The previous ChatGPT Sites deployment has been restricted to its owner. Its hosting manifest has been removed from the working tree; GitHub Pages is now the configured publishing workflow. The ignored `outputs/` folder contains previous local deployment archives.
 
 ## Design and accessibility
 

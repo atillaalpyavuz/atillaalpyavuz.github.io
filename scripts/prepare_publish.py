@@ -30,6 +30,7 @@ def prepare():
     for page in pages:
         shutil.copy2(ROOT / page, destination / page)
     shutil.copytree(ROOT / "assets", destination / "assets", dirs_exist_ok=True)
+    (destination / ".nojekyll").touch()
     for page in pages:
         parser = AssetLinks()
         parser.feed((destination / page).read_text(encoding="utf-8"))
